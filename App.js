@@ -30,16 +30,7 @@ function validarInicioSesion() {
     }
     return false;
 }
-
-
-function validarPlaca(placa) {
-    if (!placa || placa.trim() === "") {
-        console.log("Debe ingresar la placa del vehiculo");
-        return false;
-    }
-    return true;
-}
-
+//
 function validarHoras(horas) {
     const numero = Number(horas);
     if (isNaN(numero) || numero <= 0) {
@@ -55,8 +46,10 @@ function registrarEntrada() {
         return;
     }
 
+    //
     const placa = prompt("Ingrese placa del vehiculo");
-    if (!validarPlaca(placa)) {
+    if (!placa) {
+        console.log("Debe ingresar la placa");
         return;
     }
 
@@ -74,7 +67,7 @@ function registrarSalidaVehiculo() {
     if (!validarHoras(horas)) {
         return;
     }
-
+//
     const cobro = cobro_hora(Number(horas), VALOR_HORA_PARQUEADERO);
     recaudado += cobro;
     ocupado--;
