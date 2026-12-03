@@ -1,4 +1,4 @@
-const USUARIO_PARQUEADERO = "deiby_parqueadero";
+const USUARIO_PARQUEADERO = "deiby_parqueaderos";
 const CLAVE_PARQUEADERO = "HUSS-HUSS";
 const MAX_INTENTOS = 3;
 const TOTAL_CUPOS = 15;
@@ -31,7 +31,7 @@ function validarInicioSesion() {
     return false;
 }
 
-// Validaciones en funciones
+
 function validarPlaca(placa) {
     if (!placa || placa.trim() === "") {
         console.log("Debe ingresar la placa del vehiculo");
